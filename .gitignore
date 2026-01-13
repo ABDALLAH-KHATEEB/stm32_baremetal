@@ -15,3 +15,7 @@ build/
 # Dump files 
 dump
 *.dump
+# Vim files
+*.swp
+.*swo
+
