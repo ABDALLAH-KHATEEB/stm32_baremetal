@@ -39,7 +39,7 @@ int main(void) {
     CompleteIniPin(GPIOA, 7, OUTPUT_50MHZ_MODE, 0); 
 
     // 🔘 PB6: Floating Input (connected to a button or external signal)
-    CompleteIniPin(GPIOB, 6, INPUT_PULL, 0); 
+    CompleteIniPin(GPIOB, 6, INPUT_PULL, 1); 
     
     // ---------------------------------------------
     // 3. Main Application Loop
