@@ -1,0 +1,17 @@
+# Build output
+build/
+
+# object files
+*.o
+*.d
+
+#firmware
+
+*.elf
+*.bin
+*.hex
+*.map
+
+# Dump files 
+dump
+*.dump
